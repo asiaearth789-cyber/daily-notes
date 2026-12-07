@@ -11,12 +11,21 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.local
+.env.*.local
+.vercel/
+.netlify/
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
+Desktop.ini
+.AppleDouble
+._*
 *.suo
 *.ntvs*
 *.njsproj
